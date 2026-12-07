@@ -1,121 +1,95 @@
 <h1 align="center">Hola, soy Ivan Sierra Arrieta 👋</h1>
-
+<p align="center"><strong>Estudiante de Ingeniería de Sistemas | Backend & Full Stack Development</strong></p>
+<p align="center">Universidad de Cartagena · Colombia</p>
 <p align="center">
-  <em>Estudiante de Ingeniería de Sistemas · Universidad de Cartagena · 5to Semestre</em>
+  <a href="https://www.linkedin.com/in/ivan-sierra-72b3562a6/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:ivansierraarrieta88@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+## Sobre mí
+
+Soy estudiante de Ingeniería de Sistemas en la Universidad de Cartagena, con interés en el desarrollo backend y full stack, el diseño de APIs REST y las bases de datos relacionales.
+
+Aplico mis conocimientos en proyectos académicos y personales que integran interfaces de usuario, lógica de negocio, persistencia de datos y servicios en la nube. Me interesa seguir aprendiendo sobre arquitectura de software, pruebas automatizadas y despliegue de aplicaciones.
+
+- 📍 Cartagena de Indias, Colombia.
+- 💻 Interés profesional: desarrollo backend, full stack e ingeniería de software.
+- 🤝 Abierto a oportunidades junior, prácticas y colaboraciones.
+
+## Stack tecnológico
+
+Tecnologías que he utilizado en mi formación y proyectos.
+
+**Lenguajes**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
+
+**Backend y bases de datos**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square)
+
+**Frontend y móvil**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+
+**Cloud y herramientas**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+## Proyectos destacados
+
+### [UniX Driver](https://github.com/IvanS0524/Project-ISI-2026-2-G09)
+
+Plataforma académica de movilidad urbana para Cartagena de Indias, desarrollada en equipo. Centraliza la comparación de ofertas de transporte, la consulta de rutas, el seguimiento de viajes y la gestión administrativa.
+
+- API REST con arquitectura en capas y persistencia relacional.
+- Comparación multicriterio, autenticación y gestión de viajes.
+- Aplicación Android con Capacitor y arquitectura cloud documentada con AWS EC2, RDS y S3.
+- Proveedores de transporte simulados; sin integración comercial directa con Uber, DiDi o inDrive.
+
+**Stack:** Python · FastAPI · SQLAlchemy · PostgreSQL · JavaScript · Capacitor · Docker · AWS
+
+### [UniPlanner](https://github.com/IvanS0524/UniPlanner)
+
+Aplicación web de planificación universitaria que centraliza materias, notas, horarios, tareas y calendario académico. Incluye cálculos de rendimiento y proyecciones de calificaciones para alcanzar metas académicas.
+
+**Stack:** JavaScript · Node.js · MySQL · HTML · CSS · REST API
+
+### [Sistema de gestión de inventario](https://github.com/IvanS0524/ProyectoPOO)
+
+Aplicación de escritorio para gestionar productos, clientes, proveedores, compras y ventas, aplicando programación orientada a objetos y persistencia en archivos binarios.
+
+**Stack:** Java · Swing · POO
+
+### [Proyecto UTB — Bootcamp 2025](https://github.com/IvanS0524/ProyectoUTB)
+
+Sitio educativo creado durante un bootcamp de programación básica en la Universidad Tecnológica de Bolívar.
+
+**Stack:** HTML · CSS · JavaScript | [Ver demostración](https://ivans0524.github.io/ProyectoUTB/)
+
+## Actividad en GitHub
+
 <p align="center">
-  <a href="mailto:isierraa@unicartagena.edu.co"><img src="https://img.shields.io/badge/Email%20Institucional-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="mailto:ivansierraarrieta88@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ivan-sierra-72b3562a6/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="3114125095"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IvanS0524&theme=tokyonight" alt="Resumen de actividad en GitHub">
 </p>
 
 ---
 
-## 👨‍💻 Sobre mí
-
-Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**, actualmente cursando el quinto semestre. Me apasiona el desarrollo de software y la construcción de soluciones tecnológicas funcionales. Estoy en constante aprendizaje, enfocado en fortalecer mis habilidades técnicas y crecer profesionalmente en el mundo del desarrollo.
-
-- 🎓 **Universidad:** Universidad de Cartagena
-- 📍 **Ubicación:** Cartagena de Indias, Colombia
-- 🔭 **Actualmente:** Cursando 5to semestre de Ingeniería de Sistemas
-- 💡 **Interés principal:** Desarrollo de software
-- 📫 **Contacto:** isierraa@unicartagena.edu.co
-
----
-
-## 🛠️ Tecnologías y Herramientas
-
-### Lenguajes de Programación
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-### Desarrollo Web
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-### Bases de Datos
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-</p>
-
-### Paradigmas y Conceptos
-<p>
-  <img src="https://img.shields.io/badge/POO-Programación%20Orientada%20a%20Objetos-blueviolet?style=for-the-badge" />
-</p>
-
----
-
-## 🚀 Proyectos Destacados
-
-### 📦 [ProyectoPOO — Sistema de Gestión de Inventario](https://github.com/IvanS0524/ProyectoPOO)
-
-> Proyecto académico desarrollado en la asignatura de Programación Orientada a Objetos.
-
-Sistema completo de gestión para tiendas minoristas, construido en **Java con interfaz gráfica Swing**.
-
-| Módulo | Descripción |
-|--------|-------------|
-| 🏷️ Productos | Registro, modificación, eliminación y consulta con precios y stock |
-| 👥 Clientes | Gestión de clientes con datos de contacto |
-| 🏭 Proveedores | Administración de proveedores de mercancía |
-| 🛒 Transacciones | Compras (incrementan inventario) y ventas (decrementan inventario) con carrito |
-| 💾 Persistencia | Almacenamiento y recuperación de datos en archivos binarios |
-| 🖥️ Interfaz | GUI intuitiva con Java Swing |
-
-**Tecnologías:** `Java` · `Swing` · `OOP` · `Archivos Binarios`
-
----
-
-### 🌐 [Página Web — Bootcamp 2025](https://github.com/IvanS0524)
-
-> Proyecto web desarrollado durante el Bootcamp 2025.
-
-Sitio web construido aplicando fundamentos modernos de desarrollo frontend.
-
-**Tecnologías:** `HTML5` · `CSS3` · `JavaScript`
-
----
-
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=IvanS0524&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IvanS0524&theme=tokyonight" alt="Resumen del perfil" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IvanS0524&theme=tokyonight" alt="Repos por lenguaje" />
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IvanS0524&theme=tokyonight" alt="Lenguaje más commiteado" />
-</p>
-
----
-
-## 🎯 Objetivos Actuales
-
-- 📚 Profundizar mis conocimientos en desarrollo de software
-- 🌱 Explorar frameworks modernos de desarrollo web y backend
-- 🤝 Contribuir a proyectos colaborativos y de código abierto
-- 💼 Construir un portafolio sólido de proyectos reales
-
----
-
-<p align="center">
-  <em>¡Gracias por visitar mi perfil! No dudes en contactarme si tienes alguna propuesta o colaboración.</em>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IvanS0524&color=blue&style=flat-square&label=Visitas+al+perfil" />
-</p>
+<p align="center">Siempre aprendiendo, construyendo proyectos y buscando nuevos retos.</p>
+<p align="center"><a href="mailto:isierraa@unicartagena.edu.co">Correo institucional</a> · <a href="https://www.linkedin.com/in/ivan-sierra-72b3562a6/">LinkedIn</a></p>
